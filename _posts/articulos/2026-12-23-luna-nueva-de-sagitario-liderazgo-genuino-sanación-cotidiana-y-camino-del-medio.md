@@ -3,7 +3,7 @@ title: 'Luna Nueva de Sagitario: Liderazgo genuino, sanación cotidiana y camino
 date: 23 dic 2026
 category: Ritmos Lunares
 readTime: 5 min de lectura
-image: ''
+image: /assets/uploads/luna nueva sagitario portada.png
 video: https://youtu.be/LCCSVNbGWHs?si=1mNVwsYMHe2yUro3
 summary: |-
   La astróloga Andrea B. Menéndez nos guía a través de la Luna Nueva de Sagitario desde la Jyotisha, invitándonos a soltar viejos mandatos desde el discernimiento lúcido y la intuición.
