@@ -3,7 +3,7 @@ title: 'Luna Nueva de Escorpio: El llamado a la renovación profunda, la protecc
 date: 29 dic 2026
 category: Análisis & Coyuntura
 readTime: 2 min de lectura
-image: /assets/uploads/luna nueva escorpio.jpeg
+image: /assets/uploads/luna nueva escorpio.jpg
 video: ''
 summary: |-
   Por Andrea B. Menéndez
